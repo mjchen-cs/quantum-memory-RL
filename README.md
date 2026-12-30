@@ -1,8 +1,7 @@
-# Machines can learn to use quantum memory from a single bit of feedback
+
 
 Code for the manuscript
 
-> *Machines can learn to use quantum memory from a single bit of feedback*
 > (anonymous submission, under review).
 
 All hardware experiments ran on the Origin Quantum **WK_C180** superconducting processor through its cloud service in November 2026. Every number and figure in the paper can be recomputed offline from the raw data, without access to the hardware.
